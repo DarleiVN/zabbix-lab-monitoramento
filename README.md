@@ -174,3 +174,7 @@ Os itens estavam corretos, mas não exigiam ação. Triagem é separar o alerta 
 - Gatilho de **lentidão** no mesmo item, com limite acima da oscilação normal e abaixo do tempo limite de 3 s.
 - Exigir mais de uma coleta com falha antes de alertar, para um pico isolado não virar incidente.
 - Congelar o `sshd` com `kill -STOP`, sem derrubá-lo, para comparar o que `net.tcp.listen`, `net.tcp.port` e `net.tcp.service` mostram quando a porta está aberta e o serviço não responde.
+
+### Runbook
+
+O procedimento de resposta a este alerta — confirmação, causas prováveis, correção e critério de escalonamento — está em [runbook/alerta-ssh-indisponivel.md](runbook/alerta-ssh-indisponivel.md).
